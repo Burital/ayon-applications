@@ -31,6 +31,7 @@ DEFAULT_APP_GROUPS = {
     "resolve",
     "houdini",
     "blender",
+    "stax",
     "harmony",
     "tvpaint",
     "photoshop",
@@ -305,6 +306,8 @@ class ApplicationsSettings(BaseSettingsModel):
         default_factory=AppGroup, title="Houdini")
     blender: AppGroup = SettingsField(
         default_factory=AppGroup, title="Blender")
+    stax: AppGroup = SettingsField(
+        default_factory=AppGroup, title="Stax")
     harmony: AppGroup = SettingsField(
         default_factory=AppGroup, title="Harmony")
     tvpaint: AppGroup = SettingsField(
